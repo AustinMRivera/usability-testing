@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Austin Rivera - Dick's Sporting Goods Usability Testing</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f9f9f9; line-height: 1.6; }
+        .container { display: flex; min-height: 100vh; }
+        .sidebar { width: 260px; background: #2c3e50; color: white; padding: 20px 0; position: fixed; height: 100%; overflow-y: auto; }
+        .sidebar ul { list-style: none; padding: 0; margin: 0; }
+        .sidebar li { padding: 14px 20px; cursor: pointer; }
+        .sidebar li:hover { background: #34495e; }
+        .content { margin-left: 260px; padding: 40px; max-width: 1000px; }
+        h1, h2 { color: #2c3e50; }
+        table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+        th, td { border: 1px solid #ccc; padding: 12px; text-align: left; vertical-align: top; }
+        th { background: #ecf0f1; }
+        .persona img { max-width: 220px; border-radius: 8px; margin: 10px 0; display: block; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2 style="padding: 0 20px;">Navigation</h2>
+        <ul>
+            <li onclick="showSection('home')">Home</li>
+            <li onclick="showSection('heuristic')">Heuristic Evaluation</li>
+            <li onclick="showSection('personas')">Personas</li>
+            <li onclick="showSection('scenarios')">Scenarios</li>
+            <li onclick="showSection('testplan')">Test Plan</li>
+            <li onclick="showSection('script')">Moderator Script</li>
+            <li onclick="showSection('videos')">User Videos</li>
+            <li onclick="showSection('findings')">Findings</li>
+            <li onclick="showSection('recommendations')">Recommendations</li>
+            <li onclick="showSection('reflection')">Self Reflection</li>
+            <li onclick="showSection('note')">Note for Professor</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+
+		<!-- HOME -->
+        <div id="home">
+            <h1>Austin Rivera – Dick's Sporting Goods Usability Testing</h1>
+            <p><strong>Website Tested:</strong> <a href="https://www.dickssportinggoods.com/" target="_blank">Dick's Sporting Goods</a></p>
+            <p>For this project I chose the Dick’s Sporting Goods website because it is a popular retailer for camping and hiking gear that a lot of people use. The goal was to evaluate how easy it is for regular users to shop for a tent, backpack, and water filtration system and find out where the site could be better.</p>
+        </div>
+
+        <!-- HEURISTIC -->
+        <div id="heuristic" style="display:none;">
+            <h1>Heuristic Evaluation</h1>
+            <p><a href="Rivera_Austin_HeuristicEval_2_Dicks.pdf" target="_blank" style="font-size:1.1em; font-weight:bold;">
+                → Click here to view the complete Heuristic Evaluation with all screenshots (PDF)
+            </a></p>
+        </div>
+
+        <!-- PERSONAS -->
+        <div id="personas" style="display:none;">
+            <h1>Personas</h1>
+            
+            <h2>Persona 1: Sarah Thompson</h2>
+            <div class="persona">
+                <img src="https://picsum.photos/id/64/220/280" alt="Sarah Thompson">
+            </div>
+            <p><strong>Demographic information:</strong> 34 years old, married with two young children, lives in a suburb outside Kansas City</p>
+            <p><strong>Job title / main focus of activity:</strong> Elementary school teacher</p>
+            <p><strong>Goals:</strong> Balance work and family, spend quality time outdoors with her husband and kids, plan a weekend family camping trip, find affordable easy-to-use camping gear.</p>
+            <p><strong>Environment:</strong> Shops on her phone during lunch breaks or evenings at home while the kids are playing nearby.</p>
+            <p><strong>Quote:</strong> “I just want to find what I need quickly without having to jump through hoops or compare twenty different tents."
+
+            <h2>Persona 2: Mike Rivera</h2>
+            <div class="persona">
+                <img src="https://thumbs.dreamstime.com/b/attractive-african-american-ma-2945847.jpg?w=576" alt="Mike Rivera">
+            </div>
+            <p><strong>Demographic information:</strong> 28 years old, single, lives in a small apartment in a mid-sized city</p>
+            <p><strong>Job title / main focus of activity:</strong> Warehouse supervisor</p>
+            <p><strong>Goals:</strong> Move up at work, spend more time outdoors with friends, prepare gear for weekend hiking trips.</p>
+            <p><strong>Environment:</strong> Desktop at home after work or phone during breaks at the warehouse.</p>
+            <p><strong>Quote:</strong> “I want to compare products fast and not get buried in ads and promotions so I can get back to planning my trip.”</p>
+        </div>
+
+        <!-- SCENARIOS -->
+        <div id="scenarios" style="display:none;">
+            <h1>Scenarios</h1>
+            <h2>Scenario 1 – Sarah Thompson</h2>
+            <p>Sarah is a 34-year-old elementary school teacher with two young kids. She and her husband have been talking about taking the family on their first real camping trip this spring. They want to go for a weekend to a state park about two hours away. Sarah is excited but also a little nervous because she hasn’t camped since she was a teenager.</p>
+            <p>It’s a Tuesday evening after the kids are in bed. Sarah is sitting on the couch with her laptop trying to get some shopping done before she gets too tired. She opens Dick’s Sporting Goods website because she knows they have a big selection and she has a gift card from Christmas.</p>
+
+            <h2>Scenario 2 – Mike Rivera</h2>
+            <p>Mike is a 28-year-old warehouse supervisor who works long hours. He and three of his friends have planned a hiking trip to the Ozarks next month. Mike already has a decent tent, but his old backpack is falling apart and his hiking boots are worn out from last season.</p>
+            <p>It’s a Thursday night after work. Mike is sitting at his kitchen table with his laptop open. He goes to Dick’s Sporting Goods website because it’s close to his house and he likes their return policy.</p>
+        </div>
+
+        <!-- TEST PLAN -->
+        <div id="testplan" style="display:none;">
+            <h1>Test Plan</h1>
+            <h2>Goals for the Test</h2>
+            <p>The main goal of this usability test is to see how easy (or difficult) it is for real users to shop for camping and hiking gear on Dick’s Sporting Goods website.</p>
+            <ul>
+                <li><strong>Effective:</strong> Can users successfully find and choose the items they need?</li>
+                <li><strong>Efficient:</strong> How long does it take them and how many extra steps do they have to take?</li>
+                <li><strong>Engaging:</strong> Does the site feel easy and pleasant to use?</li>
+                <li><strong>Error Tolerant:</strong> Do users make mistakes, and how easily can they recover?</li>
+                <li><strong>Easy to Learn:</strong> Can first-time shoppers figure things out without getting stuck?</li>
+            </ul>
+        </div>
+
+        <!-- MODERATOR SCRIPT - FULL -->
+        <div id="script" style="display:none;">
+            <h1>Moderator Script</h1>
+            <p>Hi Name, thanks so much for doing this with me today. My name is Austin, and I’m working on a project for my Human-Computer Interaction class. How’s your day going so far? Did you have any trouble getting the Zoom link to work?</p>
+            <p>First off, I really appreciate you taking the time to help me out. For the next 45 minutes or so, we’re going to look at the Dick’s Sporting Goods website together. I’m testing how easy it is for people to shop for camping and hiking gear on the site. We’re testing the website not you. There are no wrong answers here. I just want to see how you naturally use the site and hear what you’re thinking while you do it.</p>
+            <p>One really important thing I need you to do is “think out loud” the whole time. So if something is easy, say “Okay, that was simple.” If you get confused or frustrated, just say whatever is going through your head. Even little comments help me a ton.</p>
+            <p>Now I’m going to ask you a few quick background questions:</p>
+            <ol>
+                <li>How often do you shop online for sports or outdoor gear?</li>
+                <li>What devices do you usually use when shopping online?</li>
+                <li>Have you ever shopped on Dick’s Sporting Goods website before?</li>
+                <li>When you’re shopping for outdoor gear, what’s most important to you?</li>
+                <li>Is there anything specific you usually look for when buying camping or hiking equipment?</li>
+            </ol>
+            <p>Alright, here’s how this is going to work. I’m going to give you two different shopping scenarios. Just try to do them the way you normally would. I won’t help unless you’re completely stuck.</p>
+            <p>Before we begin, do you have any questions?</p>
+            <p>Great! Go ahead and share your screen. Here’s Task Set 1 (Sarah’s family camping scenario)...</p>
+        </div>
+		
+        <!-- USER VIDEOS -->
+        <div id="videos" style="display:none;">
+            <h1>User Videos</h1>
+           
+            <h2>Participant 1</h2>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/PoP7X5LoPk4" title="Participant 1" frameborder="0" allowfullscreen></iframe>
+            </div>
+
+            <h2>Participant 2</h2>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/z5HBzSmi75Y" title="Participant 2" frameborder="0" allowfullscreen></iframe>
+            </div>
+
+            <h2>Participant 3</h2>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/kbnot9B7nvs" title="Participant 3" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+
+		<!-- FINDINGS -->
+        <div id="findings" style="display:none;">
+            <h1>Findings</h1>
+            <h2>Top Issues Observed Across Participants</h2>
+            <ul>
+                <li><strong>Search Preference:</strong> All three participants preferred using the search bar over browsing categories, describing categories as “large and daunting” or cluttered.</li>
+                <li><strong>Mobile Experience Issues:</strong> Faith had major problems on her iPad (menu and search not working). She had to switch to her iPhone.</li>
+                <li><strong>Clutter & Readability:</strong> Participants found the site cluttered and product descriptions hard to read.</li>
+                <li><strong>Compare Tool Confusion:</strong> Sandi liked the compare feature but got lost and lost items.</li>
+                <li><strong>Search Relevance:</strong> Searching for “camp stove” returned too many accessories instead of relevant stoves.</li>
+                <li><strong>Positive Feedback:</strong> All participants liked the detailed descriptions, easy checkout process, and variety of payment options. Faith and Sandi noted the site was simple for beginners.</li>
+            </ul>
+        </div>
+
+		<!-- RECOMMENDATIONS -->
+        <div id="recommendations" style="display:none;">
+            <h1>Recommendations</h1>
+            <ol>
+                <li><strong>Improve Search Relevance:</strong> Prioritize core products over accessories in search results and improve keyword matching.</li>
+                <li><strong>Enhance Mobile Experience:</strong> Fix menu and search functionality on tablets/iPads so users don’t have to switch devices.</li>
+                <li><strong>Reduce Visual Clutter:</strong> Simplify category pages and reduce excessive promotional content and accessory suggestions.</li>
+                <li><strong>Fix Compare Feature:</strong> Add a persistent comparison tray or better visual indicators so users don’t lose items during comparison.</li>
+                <li><strong>Improve Readability:</strong> Increase font size on product descriptions and add unit conversion options (Fahrenheit/Celsius).</li>
+                <li><strong>Better Category Navigation:</strong> Make top-level categories less overwhelming so you do not feel forced to search and can actually shop around a little as if you were in the store.</li>
+            </ol>
+        </div>
+		
+		<!-- SELF REFLECTION -->
+        <div id="reflection" style="display:none;">
+            <h1>Self Reflection</h1>
+            <p>Doing these usability tests taught me a lot more than I expected. Moderating the sessions was harder than it looks trying to stay neutral, keep participants talking, and take good notes at the same time was challenging. I also learned how important it is to pilot test everything beforehand. The iPad issues with Faith caught me off guard and took up a lot of time.</p>
+            
+            <p>One big takeaway was how much people rely on search instead of categories. Even though the site has a lot of good information, the way it’s organized doesn’t always match how real users think. Watching people get frustrated with things I didn’t notice before really showed me the value of user testing.</p>
+            
+            <p>I also realized how much small details matter things like font size, clutter, and mobile performance can make or break the experience. This project made me more confident in my ability to evaluate interfaces and gave me real practice with the full usability testing process. I’ll definitely use what I learned in future projects and in my career.</p>
+        </div>
+
+        <!-- NOTE FOR PROFESSOR -->
+        <div id="note" style="display:none;">
+            <h1>Note for Professor</h1>
+            <p>I had originally planned to ask all the people I interviewed to complete both scenarios. However, Zoom only allows for a 40 minute meeting and I found that the first scenario was taking the majority of the time as is. For uniformity sake I just continued to ask everyone the same single scenario. I believe this still works because it has multiple tasks still. I also greatly apologize for not getting 45 minute meetings, as I mentioned previously with Zoom only allowing for 40 minutes and my first test not having enough time for the second scenario so then I felt I just had to do only do the same scenario for each one, so I greatly apologize if I had to do this again I would certainly do it a little different.</p>
+        </div>
+
+
+    </div>
+</div>
+
+<script>
+function showSection(section) {
+    document.querySelectorAll('.content > div').forEach(div => div.style.display = 'none');
+    document.getElementById(section).style.display = 'block';
+}
+</script>
+
+</body>
+</html>
